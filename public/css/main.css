@@ -1,0 +1,60 @@
+/*
+ * Fitxer de configuració de colors i estils base
+ * Basat en el logotip de la Fundació Vallparadís
+ */
+
+:root {
+    /* Colors base del logotip */
+    --color-orange-main: #f27121;
+    --color-orange-pastel: #fff7ed;
+    --color-orange-light: #ffedd5;
+    --color-white: #ffffff;
+    --color-black: #1a1a1a;
+    --color-gray-text: #4a4a4a;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #f27121 0%, #ff8c42 100%);
+    --gradient-soft: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%);
+}
+
+body {
+    background-color: var(--color-orange-pastel);
+    color: var(--color-black);
+    font-family: 'Outfit', 'Inter', sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+/* Animacions suaus */
+.hover-scale {
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-scale:hover {
+    transform: scale(1.02);
+}
+
+/* Efecte de vidre (glassmorphism) */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Personalització del scroll */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-orange-pastel);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-orange-main);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #e6661a;
+}
